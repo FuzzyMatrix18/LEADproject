@@ -1,7 +1,6 @@
 // server/src/controllers/lead.controller.ts
 import type { Request, Response, NextFunction } from 'express';
 import Lead from '../models/lead.model.js';
-import { AppError } from '../utils/appError.js'; // Custom AppError extending Error
 
 export const getLeads = async (req: Request, res: Response, next: NextFunction): Promise<void> => {
   try {

@@ -40,15 +40,6 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
+    "esModuleInterop": true
   }
-    {
-  "compilerOptions": {
-    "target": "ES2022",
-    "module": "NodeNext",          // Change this from CommonJS
-    "moduleResolution": "NodeNext",  // Add this to handle modern lookups
-    "strict": true,
-    "esModuleInterop": true,
-    "skipLibCheck": true
-  }
-}
 }

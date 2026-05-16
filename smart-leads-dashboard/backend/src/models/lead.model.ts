@@ -1,5 +1,5 @@
 // server/src/models/lead.model.ts
-import { Schema, model, Document } from 'mongoose';
+import { Schema, model, type Document } from 'mongoose';
 import { LeadStatus, LeadSource } from '../constants/leads.js';
 
 export interface ILead extends Document {
